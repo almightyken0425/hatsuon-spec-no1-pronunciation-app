@@ -11,7 +11,7 @@
 - Design git 尚未建立
 - 本 repo 是 Spec 仲裁端
 - Impl git 承載 React Native Expo App
-- 配對以 `decision_framework_router` 的註冊表為準
+- 配對以 `product-scope` 的註冊表為準
 
 ---
 
@@ -28,21 +28,21 @@
 
 - `no1_data_models/`
   - 承載字元與題組資料
-  - 套用 `spec_writer` Model 政策
+  - 套用 `code-spec` Model 政策
 - `no2_screens/`
   - 承載總覽與練習畫面
-  - 套用 `spec_writer` Screen 政策
+  - 套用 `code-spec` Screen 政策
 - `no3_logics/`
   - 承載刷題與進度行為
-  - 套用 `spec_writer` Logic 政策
+  - 套用 `code-spec` Logic 政策
 
 ---
 
 ## 原生工作規則
 
-- 任何改動先使用 `decision_framework_router`
-- 所有 Spec 改動使用 `spec_writer`
-- Markdown 改動使用 `universal_writing_linter`
+- 任何改動先使用 `product-scope`
+- 所有 Spec 改動使用 `code-spec`
+- Markdown 改動使用 `doc-markdown`
 - Spec 變動要檢查 Impl
 - 上游需求與 Product Map 已建立
 - Design 建立後要加入配對檢查
