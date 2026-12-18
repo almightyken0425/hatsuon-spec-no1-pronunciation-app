@@ -11,7 +11,7 @@
 - Design git 尚未建立
 - 本 repo 是 Spec 仲裁端
 - Impl git 承載 React Native Expo App
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
