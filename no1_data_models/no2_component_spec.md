@@ -60,7 +60,7 @@ components = 字元自身 id、基底清音字元 id、`dakuten`、小假名識�
 
 components = 字元自身 id、基底清音字元 id、`handakuten`、小假名識別碼
 
-例：ぴゃ の components = `h102`、`h007`、`handakuten`、`small_ya`
+例：ぴゃ の components = `h102`、`h027`、`handakuten`、`small_ya`
 
 **促音**
 
